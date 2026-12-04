@@ -1,5 +1,5 @@
 # sidehustlematchmaker-SHU-SE-project
-Client-side student side-hustle recommendation web app built with HTML, CSS, and JavaScript using a weighted compatibility algorithm and PKR earning estimates.
+student side-hustle recommendation web app built with HTML, CSS, and JavaScript using a weighted compatibility algorithm and PKR earning estimates.
 # SideHustle Matchmaker
 
 SideHustle Matchmaker is a client-side student side-hustle recommendation web application built with HTML5, CSS3, and vanilla JavaScript (ES6+). It evaluates a student's skills, interests, daily available time, starting budget, and experience level against a local dataset of 12 side hustles and ranks the top five matches with compatibility scores, reasons, and indicative PKR earning estimates.
