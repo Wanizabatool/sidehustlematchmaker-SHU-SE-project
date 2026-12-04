@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SideHustle Matchmaker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo">SideHustle<span>Match</span></a>
+    <button id="menuToggle" class="menu-toggle">☰</button>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#how">How It Works</a>
+      <a href="#finder">Find Your Hustle</a>
+    </div>
+    <a href="#finder" class="nav-button">Get Started</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-text">
+      <span class="badge">🚀 Discover Your Potential</span>
+      <h1>Find Your Perfect <span>Side Hustle</span></h1>
+      <p>Discover online earning opportunities that match your skills, interests, time and budget.</p>
+      <a href="#finder" class="primary-button">Get Started →</a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="main-illustration">💻</div>
+      <div class="floating-card card-one">💰 Earn Online</div>
+      <div class="floating-card card-two">✨ Your Future</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-container">
+  <div><h2>12+</h2><p>Hustle Ideas</p></div>
+  <div><h2>100%</h2><p>Personalized</p></div>
+  <div><h2>Free</h2><p>To Explore</p></div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section-padding">
+  <h2 class="section-title">How It Works</h2>
+  <p class="section-subtitle">Your journey to online earning starts here</p>
+
+  <div class="steps-container">
+    <div class="step-card">
+      <span>01</span>
+      <h3>Tell Us About You</h3>
+      <p>Select your skills, interests, time and budget.</p>
+    </div>
+
+    <div class="step-card">
+      <span>02</span>
+      <h3>Get Matched</h3>
+      <p>Our smart algorithm finds suitable side hustles.</p>
+    </div>
+
+    <div class="step-card">
+      <span>03</span>
+      <h3>Start Earning</h3>
+      <p>Explore your matches and start your journey.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUESTIONNAIRE -->
+<section id="finder" class="finder-section section-padding">
+  <div class="finder-container">
+    <h2 class="section-title">Find Your Best Match</h2>
+    <p class="section-subtitle">Answer a few questions to discover your opportunities</p>
+
+    <form id="matchForm">
+
+      <div class="form-card">
+        <h3>🎯 What are your skills?</h3>
+        <div class="option-grid">
+          <label class="option-card"><input type="checkbox" name="skills" value="Graphic Design"> Graphic Design</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Writing"> Writing</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Programming"> Programming</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Video Editing"> Video Editing</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Social Media"> Social Media</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Communication"> Communication</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Teaching"> Teaching</label>
+          <label class="option-card"><input type="checkbox" name="skills" value="Photography"> Photography</label>
+        </div>
+        <p class="validation-message" id="skillsError"></p>
+      </div>
+
+      <div class="form-card">
+        <h3>❤️ What interests you?</h3>
+        <div class="option-grid">
+          <label class="option-card"><input type="checkbox" name="interests" value="Technology"> Technology</label>
+          <label class="option-card"><input type="checkbox" name="interests" value="Creativity"> Creativity</label>
+          <label class="option-card"><input type="checkbox" name="interests" value="Business"> Business</label>
+          <label class="option-card"><input type="checkbox" name="interests" value="Education"> Education</label>
+          <label class="option-card"><input type="checkbox" name="interests" value="Social Media"> Social Media</label>
+        </div>
+        <p class="validation-message" id="interestsError"></p>
+      </div>
+
+      <div class="form-card">
+        <h3>⏰ Daily available time?</h3>
+        <div class="option-grid">
+          <label class="option-card"><input type="radio" name="time" value="1"> 1 Hour</label>
+          <label class="option-card"><input type="radio" name="time" value="2"> 2 Hours</label>
+          <label class="option-card"><input type="radio" name="time" value="4"> 3–4 Hours</label>
+          <label class="option-card"><input type="radio" name="time" value="6"> 5+ Hours</label>
+        </div>
+        <p class="validation-message" id="timeError"></p>
+      </div>
+
+      <div class="form-card">
+        <h3>💵 Your starting budget?</h3>
+        <div class="option-grid">
+          <label class="option-card"><input type="radio" name="budget" value="0"> Rs. 0</label>
+          <label class="option-card"><input type="radio" name="budget" value="1"> Under Rs. 2,000</label>
+          <label class="option-card"><input type="radio" name="budget" value="2"> Rs. 2,000–5,000</label>
+          <label class="option-card"><input type="radio" name="budget" value="3"> Rs. 5,000+</label>
+        </div>
+        <p class="validation-message" id="budgetError"></p>
+      </div>
+
+      <div class="form-card">
+        <h3>📈 Your experience level?</h3>
+        <div class="option-grid">
+          <label class="option-card"><input type="radio" name="experience" value="0"> Beginner</label>
+          <label class="option-card"><input type="radio" name="experience" value="1"> Intermediate</label>
+          <label class="option-card"><input type="radio" name="experience" value="2"> Advanced</label>
+        </div>
+        <p class="validation-message" id="experienceError"></p>
+      </div>
+
+      <button type="submit" class="primary-button submit-button">Find My Matches ✨</button>
+    </form>
+  </div>
+</section>
+
+<!-- MATCH RESULTS -->
+<section id="results" class="results-section section-padding">
+  <div class="results-container">
+    <h2 class="section-title">Your Best Matches 🎉</h2>
+    <p id="resultsSummary" class="section-subtitle"></p>
+    <div id="resultsList" class="results-list"></div>
+
+    <div class="results-actions">
+      <button id="tryAgainButton" class="secondary-button">Try Again</button>
+      <button id="exploreAllButton" class="primary-button">Explore All Hustles</button>
+    </div>
+
+    <div id="allHustlesArea" class="all-hustles-area">
+      <h2 class="section-title">All Side Hustles</h2>
+      <div id="allHustlesGrid" class="all-hustles-grid"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 SideHustle Matchmaker | Software Engineering Project</p>
+  <p>Find your skills. Discover opportunities. Start earning.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
